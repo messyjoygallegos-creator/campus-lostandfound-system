@@ -1,0 +1,171 @@
+/* ============================================================
+   Campus Lost and Found - Custom Styles
+   Color scheme: Dark green (#1a5c38) and white
+   ============================================================ */
+
+:root {
+    --primary: #1a5c38;
+    --primary-dark: #13452a;
+    --primary-light: #e8f5e9;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+}
+
+a {
+    color: var(--primary);
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+.btn-primary {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+.btn-outline-primary {
+    color: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary) !important;
+    color: #fff !important;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar .nav-link.active {
+    font-weight: 600;
+}
+
+.card {
+    border-radius: 8px;
+    border: none;
+}
+
+.card-header {
+    border-radius: 8px 8px 0 0 !important;
+}
+
+.card-img-top {
+    border-radius: 8px 8px 0 0;
+}
+
+.badge {
+    font-size: 0.8rem;
+}
+
+.footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+}
+
+/* Table styles */
+.table > :not(caption) > * > * {
+    vertical-align: middle;
+}
+
+/* Form styles */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(26, 92, 56, 0.25);
+}
+
+/* Pagination */
+.page-item.active .page-link {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.page-link {
+    color: var(--primary);
+}
+
+.page-link:hover {
+    color: var(--primary-dark);
+}
+
+/* Toast / alert positioning */
+.alert {
+    border-radius: 8px;
+}
+
+/* Dashboard cards */
+.card.text-center .fs-2 {
+    line-height: 1.2;
+}
+
+/* Nav tabs */
+.nav-tabs .nav-link.active {
+    color: var(--primary) !important;
+    font-weight: 600;
+    border-bottom: 2px solid var(--primary);
+}
+
+.nav-tabs .nav-link {
+    color: #6c757d;
+}
+
+/* Modal headers */
+.modal-header {
+    border-radius: 8px 8px 0 0;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .navbar .navbar-nav {
+        margin-top: 0.5rem;
+    }
+
+    .display-4 {
+        font-size: 2rem;
+    }
+}
+
+/* Placeholder image background */
+.card-img-top.placeholder {
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Quick link buttons */
+.d-grid .btn {
+    text-align: left;
+    padding: 0.75rem 1rem;
+}
+
+/* Notification badge animation */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.badge-pulse {
+    animation: pulse 1.5s infinite;
+}
+
+/* Status colors override */
+.bg-primary { background-color: var(--primary) !important; }
+
+/* min-vh-75 helper */
+.min-vh-75 {
+    min-height: 75vh;
+}
